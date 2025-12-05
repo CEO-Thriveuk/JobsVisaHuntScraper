@@ -1,0 +1,1 @@
+scrapy crawl jobvisahunt_spider
